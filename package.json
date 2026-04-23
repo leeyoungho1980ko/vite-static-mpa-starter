@@ -1,0 +1,23 @@
+{
+  "name": "01-03-vite",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "node ./scripts/build-static.mjs",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.2.3",
+    "@tailwindcss/vite": "^4.2.3",
+    "tailwindcss": "^4.2.2",
+    "typescript": "~6.0.2",
+    "vite": "^8.0.9"
+  },
+  "dependencies": {
+    "gsap": "^3.15.0",
+    "nunjucks": "^3.2.4",
+    "swiper": "^12.1.3"
+  }
+}

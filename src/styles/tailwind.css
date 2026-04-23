@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+/* デザイントークン（カスタム色など）は @theme で定義 → text-mint-500 / bg-mint-500 などで利用可能 */
+@theme {
+  --color-mint-500: oklch(0.72 0.11 178);
+}
+
+/* MPA の HTML をユーティリティクラス検出の対象にする */
+@source "../pages/**/*.html";
+@source "../components/**/*.html";
+@source "../../index.html";

@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  <title>title</title>
+  <meta name="viewport" content="width=device-width,maximum-scale=1">
+  {% block head %}
+  {% endblock %}
+  <script type="text/javascript">
+    console.log("Hello World");
+  </script>
+</head>
+
+<body>
+  <div class="page-layout">
+    {% include "components/header.html" %}
+    {% block content %}
+    {% endblock %}
+    {% include "components/footer.html" %}
+  </div>
+  {% block scripts %}
+  {% endblock %}
+</body>
+
+</html>
